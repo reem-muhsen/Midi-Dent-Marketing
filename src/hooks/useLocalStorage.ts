@@ -1,0 +1,15 @@
+import { useEffect, useState } from 'react'
+export function useLocalStorage<T>(key: string, initial: T, validate?: (v: unknown) => v is T) {
+  const [value, setValue] = useState<T>(() => {
+    try {
+      const raw = localStorage.getItem(key)
+      if (!raw) return initial
+      const parsed = JSON.parse(raw)
+      return !validate || validate(parsed) ? parsed : initial
+    } catch { return initial }
+  })
+  useEffect(() => {
+    try { localStorage.setItem(key, JSON.stringify(value)) } catch { /* Storage unavailable */ }
+  }, [key, value])
+  return [value, setValue] as const
+}

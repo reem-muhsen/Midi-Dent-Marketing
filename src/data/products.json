@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "md-001",
+    "name": "Dental apron ( dental bib )",
+    "description": "33*45cm, paper*2 + PE film*1, blue, green, pink, yellow, orange, purple, white",
+    "category": "Dental Clinics",
+    "image": "images/dental-apron-dental-bib.png",
+    "price": 123.0,
+    "originalPrice": 50.0,
+    "sortOrder": 1
+  },
+  {
+    "id": "md-002",
+    "name": "Saliva Ejector",
+    "description": "Saliva Ejector, 145*6.5mm, PVC, clear tube + blue tip Removable / Immovable tip",
+    "category": "Dental Clinics",
+    "image": "images/seliva-ejector.png",
+    "price": 159.0,
+    "originalPrice": 90.0,
+    "sortOrder": 2
+  },
+  {
+    "id": "md-003",
+    "name": "Dental bib clip",
+    "description": "Dental bib clip 40cm, silicone strip + metal clip + casing",
+    "category": "Dental Clinics",
+    "image": "images/dental-bib-clip.png",
+    "price": 159.0,
+    "originalPrice": 7.0,
+    "sortOrder": 3
+  },
+  {
+    "id": "md-004",
+    "name": "Dental Bibs with Tie",
+    "description": "Dental bib with tie 43cm*35cm,2ply paper+1ply PE film",
+    "category": "Dental Clinics",
+    "image": "images/dental-bib-with-tie.png",
+    "price": 90.0,
+    "originalPrice": 90.0,
+    "sortOrder": 4
+  },
+  {
+    "id": "md-005",
+    "name": "Cotton roll",
+    "description": "Cotton roll,10*38mm",
+    "category": "Dental Clinics",
+    "image": "images/cotton-roll.png",
+    "price": 12.0,
+    "originalPrice": 12.0,
+    "sortOrder": 5
+  },
+  {
+    "id": "md-006",
+    "name": "Gauze",
+    "description": "Gauze 5cm*5cm,4ply,non-sterile",
+    "category": "Dental Clinics",
+    "image": "images/gauze.png",
+    "price": 70.0,
+    "originalPrice": null,
+    "sortOrder": 6
+  },
+  {
+    "id": "md-007",
+    "name": "Protective glasses",
+    "description": "Glasses to protect eyes during dental procedures.",
+    "category": "Dental Clinics",
+    "image": "images/protective-glasses.png",
+    "price": 5.0,
+    "originalPrice": null,
+    "sortOrder": 7
+  },
+  {
+    "id": "md-008",
+    "name": "Bed sheet",
+    "description": "80*180cm/sheet white/blue/pink,30gms",
+    "category": "Dental Clinics",
+    "image": "images/bed-sheet.png",
+    "price": 40.0,
+    "originalPrice": null,
+    "sortOrder": 8
+  },
+  {
+    "id": "md-009",
+    "name": "Dental needle",
+    "description": "30G (38mm, 32mm, 25mm, 21mm)",
+    "category": "Dental Clinics",
+    "image": "images/dental-needle.png",
+    "price": 17.0,
+    "originalPrice": null,
+    "sortOrder": 9
+  },
+  {
+    "id": "md-010",
+    "name": "Dental irrigating needle",
+    "description": "Single hole",
+    "category": "Dental Clinics",
+    "image": "images/dental-irrigating-needle.png",
+    "price": 45.0,
+    "originalPrice": null,
+    "sortOrder": 10
+  },
+  {
+    "id": "md-011",
+    "name": "Disposable syringe",
+    "description": "3ml green 21G",
+    "category": "Dental Clinics",
+    "image": "images/disposable-syringe.png",
+    "price": 40.0,
+    "originalPrice": null,
+    "sortOrder": 11
+  },
+  {
+    "id": "md-012",
+    "name": "k-Files",
+    "description": "25mm (#30,#8,#10,#15,#20,#25) — 31mm (#15,#20,#25)",
+    "category": "Dental Clinics",
+    "image": "images/k-files.png",
+    "price": 10.0,
+    "originalPrice": null,
+    "sortOrder": 12
+  },
+  {
+    "id": "md-013",
+    "name": "H-files",
+    "description": "25mm (#15, #20, #25)",
+    "category": "Dental Clinics",
+    "image": "images/h-files.png",
+    "price": 10.0,
+    "originalPrice": null,
+    "sortOrder": 13
+  },
+  {
+    "id": "md-014",
+    "name": "z-k3",
+    "description": "Mixed 25mm, K1 25mm, K2 25mm, mixed 31mm",
+    "category": "Dental Clinics",
+    "image": "images/z-k3.png",
+    "price": 40.0,
+    "originalPrice": null,
+    "sortOrder": 14
+  },
+  {
+    "id": "md-015",
+    "name": "Gutta percha (GP)",
+    "description": "GP 06/25 , GP 06/20 , GP 06/30",
+    "category": "Dental Clinics",
+    "image": "images/gutta-percha-gp.png",
+    "price": 15.0,
+    "originalPrice": null,
+    "sortOrder": 15
+  },
+  {
+    "id": "md-016",
+    "name": "Matrix band",
+    "description": "1.041 — 1.330",
+    "category": "Dental Clinics",
+    "image": "images/matrix-band.png",
+    "price": 40.0,
+    "originalPrice": null,
+    "sortOrder": 16
+  },
+  {
+    "id": "md-017",
+    "name": "Diamond burs",
+    "description": "TF12, TF13, TF14, TR13, TR12, FO27, SO21, SO20, EX12, BR31, BR40, SI48, TR62C, TR13C, TF13C",
+    "category": "Dental Clinics",
+    "image": "images/diamond-burs.png",
+    "price": 10.0,
+    "originalPrice": null,
+    "sortOrder": 17
+  },
+  {
+    "id": "md-018",
+    "name": "Carbide burs",
+    "description": "RA 04, FG 7902, RA 38, FG 07L, FG 557, RA C21-012, FG 05, FG 0l gingival, crown slitter short/long",
+    "category": "Dental Clinics",
+    "image": "images/carbide-burs.png",
+    "price": 15.0,
+    "originalPrice": null,
+    "sortOrder": 18
+  },
+  {
+    "id": "md-019",
+    "name": "Paper points (PP)",
+    "description": "PP 06/25 , PP 06/20 , PP 06/30",
+    "category": "Dental Clinics",
+    "image": "images/paper-points-pp.png",
+    "price": 15.0,
+    "originalPrice": null,
+    "sortOrder": 19
+  },
+  {
+    "id": "md-020",
+    "name": "Fiber post bioceramic",
+    "description": "Bioceramic fiber post used in dental restorations.",
+    "category": "Dental Clinics",
+    "image": "images/fiber-post-bioceramic.png",
+    "price": 25.0,
+    "originalPrice": null,
+    "sortOrder": 20
+  },
+  {
+    "id": "md-021",
+    "name": "Fiber strip",
+    "description": "Flexible strip used for dental procedures.",
+    "category": "Dental Clinics",
+    "image": "images/fiber-strip.png",
+    "price": 50.0,
+    "originalPrice": null,
+    "sortOrder": 21
+  },
+  {
+    "id": "md-022",
+    "name": "Wooden wedge - 1.080",
+    "description": "Wooden wedge for separating teeth in procedures.",
+    "category": "Dental Clinics",
+    "image": "images/wooden-wedge-1-080.png",
+    "price": 15.0,
+    "originalPrice": null,
+    "sortOrder": 22
+  },
+  {
+    "id": "md-023",
+    "name": "Screw post titanium",
+    "description": "Titanium post for dental restorations.",
+    "category": "Dental Clinics",
+    "image": "images/screw-post-titanium.png",
+    "price": 70.0,
+    "originalPrice": null,
+    "sortOrder": 23
+  },
+  {
+    "id": "md-024",
+    "name": "Screw post gold plated",
+    "description": "Gold-plated post for dental restorations.",
+    "category": "Dental Clinics",
+    "image": "images/screw-post-gold-plated.png",
+    "price": 50.0,
+    "originalPrice": null,
+    "sortOrder": 24
+  },
+  {
+    "id": "md-025",
+    "name": "Gutter cutter",
+    "description": "Tool for cutting dental gutters.",
+    "category": "Dental Clinics",
+    "image": "images/gutter-cutter.png",
+    "price": 100.0,
+    "originalPrice": null,
+    "sortOrder": 25
+  },
+  {
+    "id": "md-026",
+    "name": "Ligature ring",
+    "description": "Ring used to secure orthodontic ligatures.",
+    "category": "Dental Clinics",
+    "image": "images/ligature-ring.png",
+    "price": 15.0,
+    "originalPrice": null,
+    "sortOrder": 26
+  },
+  {
+    "id": "md-027",
+    "name": "Welding rod",
+    "description": "Rod for dental welding applications.",
+    "category": "Dental Clinics",
+    "image": "images/welding-rod.png",
+    "price": 7.0,
+    "originalPrice": null,
+    "sortOrder": 27
+  },
+  {
+    "id": "md-028",
+    "name": "Rubber dam kit",
+    "description": "Kit to isolate teeth during treatment.",
+    "category": "Dental Clinics",
+    "image": "images/rubber-dam-kit.png",
+    "price": 120.0,
+    "originalPrice": null,
+    "sortOrder": 28
+  },
+  {
+    "id": "md-029",
+    "name": "Rubber dam sheets",
+    "description": "Sheets used with rubber dam kit for isolation.",
+    "category": "Dental Clinics",
+    "image": "images/rubber-dam-sheets.png",
+    "price": 50.0,
+    "originalPrice": null,
+    "sortOrder": 29
+  },
+  {
+    "id": "md-030",
+    "name": "3M bond",
+    "description": "Adhesive bonding agent for dental procedures.",
+    "category": "Dental Clinics",
+    "image": "images/3m-bond.png",
+    "price": 120.0,
+    "originalPrice": null,
+    "sortOrder": 30
+  },
+  {
+    "id": "md-031",
+    "name": "Fuji I cement",
+    "description": "Dental cement for restorative purposes.",
+    "category": "Dental Clinics",
+    "image": "images/fuji-i-cement.png",
+    "price": 180.0,
+    "originalPrice": null,
+    "sortOrder": 31
+  },
+  {
+    "id": "md-032",
+    "name": "Polishing discs",
+    "description": "1.071 color 14mm",
+    "category": "Dental Clinics",
+    "image": "images/polishing-discs.png",
+    "price": 25.0,
+    "originalPrice": null,
+    "sortOrder": 32
+  },
+  {
+    "id": "md-033",
+    "name": "Fog Free Photo",
+    "description": "Device or spray to prevent fog on dental mirrors.",
+    "category": "Dental Clinics",
+    "image": "images/fog-free-photo.png",
+    "price": 250.0,
+    "originalPrice": null,
+    "sortOrder": 33
+  },
+  {
+    "id": "md-034",
+    "name": "Cheek retractor - M, L",
+    "description": "Retractors to hold cheeks away during treatment.",
+    "category": "Dental Clinics",
+    "image": "images/cheek-retractor-m-l.png",
+    "price": 10.0,
+    "originalPrice": null,
+    "sortOrder": 34
+  },
+  {
+    "id": "md-035",
+    "name": "Ortho wax",
+    "description": "Wax for orthodontic appliances to prevent irritation.",
+    "category": "Dental Clinics",
+    "image": "images/ortho-wax.png",
+    "price": 3.0,
+    "originalPrice": null,
+    "sortOrder": 35
+  },
+  {
+    "id": "md-036",
+    "name": "Root canal measure",
+    "description": "Tool to measure root canal length accurately.",
+    "category": "Dental Clinics",
+    "image": "images/root-canal-measure.png",
+    "price": 10.0,
+    "originalPrice": null,
+    "sortOrder": 36
+  },
+  {
+    "id": "md-037",
+    "name": "Tooth shape mirror",
+    "description": "description",
+    "category": "Dental Clinics",
+    "image": "images/tooth-shape-mirror.png",
+    "price": 10.0,
+    "originalPrice": null,
+    "sortOrder": 37
+  },
+  {
+    "id": "md-038",
+    "name": "Mirror probe, tweezer kit",
+    "description": "Kit with mirror, probe, and tweezers for examination.",
+    "category": "Dental Clinics",
+    "image": "images/mirror-probe-tweezer-kit.png",
+    "price": 15.0,
+    "originalPrice": null,
+    "sortOrder": 38
+  },
+  {
+    "id": "md-039",
+    "name": "Hand piece",
+    "description": "Dental handpiece used for drilling and polishing.",
+    "category": "Dental Clinics",
+    "image": "images/hand-piece.png",
+    "price": 100.0,
+    "originalPrice": null,
+    "sortOrder": 39
+  },
+  {
+    "id": "md-040",
+    "name": "Light cure",
+    "description": "Device to cure light-sensitive dental materials.",
+    "category": "Dental Clinics",
+    "image": "images/light-cure.png",
+    "price": 200.0,
+    "originalPrice": null,
+    "sortOrder": 40
+  },
+  {
+    "id": "md-041",
+    "name": "Triple syringe",
+    "description": "Syringe with air, water, and spray functions.",
+    "category": "Dental Clinics",
+    "image": "images/triple-syringe.png",
+    "price": 70.0,
+    "originalPrice": null,
+    "sortOrder": 41
+  },
+  {
+    "id": "md-042",
+    "name": "Implant contra",
+    "description": "Instrument to count dental implants during procedures.",
+    "category": "Dental Clinics",
+    "image": "images/implant-contra.png",
+    "price": 600.0,
+    "originalPrice": null,
+    "sortOrder": 42
+  },
+  {
+    "id": "md-043",
+    "name": "Mesh base mini roth brackets",
+    "description": "MROTH-22M",
+    "category": "Dental Clinics",
+    "image": "images/mesh-base-mini-roth-brackets.png",
+    "price": 15.0,
+    "originalPrice": null,
+    "sortOrder": 43
+  },
+  {
+    "id": "md-044",
+    "name": "Niti arch wires",
+    "description": "N10-139AU, N10-149CU",
+    "category": "Dental Clinics",
+    "image": "images/niti-arch-wires.png",
+    "price": 15.0,
+    "originalPrice": null,
+    "sortOrder": 44
+  },
+  {
+    "id": "md-045",
+    "name": "Power chain",
+    "description": "E12-241ED",
+    "category": "Dental Clinics",
+    "image": "images/power-chain.png",
+    "price": 20.0,
+    "originalPrice": null,
+    "sortOrder": 45
+  },
+  {
+    "id": "md-046",
+    "name": "Twisted wire",
+    "description": "TSW",
+    "category": "Dental Clinics",
+    "image": "images/twisted-wire.png",
+    "price": 90.0,
+    "originalPrice": null,
+    "sortOrder": 46
+  },
+  {
+    "id": "md-047",
+    "name": "Arch wire sleeve",
+    "description": "E12-249EC",
+    "category": "Dental Clinics",
+    "image": "images/arch-wire-sleeve.png",
+    "price": 30.0,
+    "originalPrice": null,
+    "sortOrder": 47
+  },
+  {
+    "id": "md-048",
+    "name": "Bondable lingual button",
+    "description": "A14-86AB",
+    "category": "Dental Clinics",
+    "image": "images/bondable-lingual-button.png",
+    "price": 10.0,
+    "originalPrice": null,
+    "sortOrder": 48
+  },
+  {
+    "id": "md-049",
+    "name": "Bondable lingual cleats",
+    "description": "A13-89AC",
+    "category": "Dental Clinics",
+    "image": "images/bondable-lingual-cleats.png",
+    "price": 10.0,
+    "originalPrice": null,
+    "sortOrder": 49
+  },
+  {
+    "id": "md-050",
+    "name": "Crimpable hook short",
+    "description": "A11-78AA",
+    "category": "Dental Clinics",
+    "image": "images/crimpable-hook-short.png",
+    "price": 12.0,
+    "originalPrice": null,
+    "sortOrder": 50
+  },
+  {
+    "id": "md-051",
+    "name": "Crimpable hook long",
+    "description": "A13-80AA",
+    "category": "Dental Clinics",
+    "image": "images/crimpable-hook-long.png",
+    "price": 12.0,
+    "originalPrice": null,
+    "sortOrder": 51
+  },
+  {
+    "id": "md-052",
+    "name": "Traction hook",
+    "description": "111-138AN",
+    "category": "Dental Clinics",
+    "image": "images/traction-hook.png",
+    "price": 10.0,
+    "originalPrice": null,
+    "sortOrder": 52
+  },
+  {
+    "id": "md-053",
+    "name": "Lingual sheath",
+    "description": "A12-95AE",
+    "category": "Dental Clinics",
+    "image": "images/tlingual-sheath.png",
+    "price": 12.0,
+    "originalPrice": null,
+    "sortOrder": 53
+  },
+  {
+    "id": "md-054",
+    "name": "Stainless steel expansion screw",
+    "description": "SEH-18, SEH-19",
+    "category": "Dental Clinics",
+    "image": "images/stainless-steel-expansion-screw.png",
+    "price": 30.0,
+    "originalPrice": null,
+    "sortOrder": 54
+  },
+  {
+    "id": "md-055",
+    "name": "Face masks",
+    "description": "Partly adjustable (A11-103AI), single bar (A11-104AI), adjustable (A11-102AI)",
+    "category": "Dental Clinics",
+    "image": "images/face-masks.png",
+    "price": 5.0,
+    "originalPrice": null,
+    "sortOrder": 55
+  },
+  {
+    "id": "md-056",
+    "name": "1st space maintainer",
+    "description": "description",
+    "category": "Dental Clinics",
+    "image": "images/1st-space-maintainer.png",
+    "price": 200.0,
+    "originalPrice": null,
+    "sortOrder": 56
+  },
+  {
+    "id": "md-057",
+    "name": "5# premolar rough band",
+    "description": "11-76AB + A2, preweld mini roth 022 brackets with hook and lingual sheath no hook",
+    "category": "Dental Clinics",
+    "image": "images/5-premolar-rough-band-png.png",
+    "price": 10.0,
+    "originalPrice": null,
+    "sortOrder": 57
+  },
+  {
+    "id": "md-058",
+    "name": "Kobayashi shorty ties",
+    "description": "KB-03S",
+    "category": "Dental Clinics",
+    "image": "images/kobayashi-shorty-ties.png",
+    "price": 80.0,
+    "originalPrice": null,
+    "sortOrder": 58
+  },
+  {
+    "id": "md-059",
+    "name": "ACE.M",
+    "description": "Endodontic or dental instrument for root canal treatment.",
+    "category": "Dental Clinics",
+    "image": "images/ace-m.png",
+    "price": 0.0,
+    "originalPrice": null,
+    "sortOrder": 59
+  },
+  {
+    "id": "md-060",
+    "name": "Micropex",
+    "description": "Instrument used in endodontics for precise canal shaping.",
+    "category": "Dental Clinics",
+    "image": "images/micropex.png",
+    "price": 0.0,
+    "originalPrice": null,
+    "sortOrder": 60
+  },
+  {
+    "id": "md-061",
+    "name": "Black",
+    "description": "Black-colored dental accessory or material.",
+    "category": "Dental Clinics",
+    "image": "images/black.png",
+    "price": 10.0,
+    "originalPrice": null,
+    "sortOrder": 61
+  },
+  {
+    "id": "md-062",
+    "name": "Dental sensor",
+    "description": "Sensor for digital dental imaging.",
+    "category": "Dental Clinics",
+    "image": "images/dental-sensor.png",
+    "price": 4500.0,
+    "originalPrice": null,
+    "sortOrder": 62
+  },
+  {
+    "id": "md-063",
+    "name": "Dental Unit",
+    "description": "Cushion color: U010: green",
+    "category": "Dental Clinics",
+    "image": "images/cushion.png",
+    "price": 15000.0,
+    "originalPrice": null,
+    "sortOrder": 63
+  },
+  {
+    "id": "md-064",
+    "name": "Ceramics block",
+    "description": "Ceramics block - Kingch Zirconia blocks (multiple entries).",
+    "category": "Dental Labs",
+    "image": "images/ceramics-block.png",
+    "price": 300.0,
+    "originalPrice": null,
+    "sortOrder": 64
+  },
+  {
+    "id": "md-065",
+    "name": "PMMA monolayer",
+    "description": "PMMA monolayer - Pmma blocks.",
+    "category": "Dental Labs",
+    "image": "images/pmma-monolayer.png",
+    "price": 80.0,
+    "originalPrice": null,
+    "sortOrder": 65
+  },
+  {
+    "id": "md-066",
+    "name": "Micromotor 50,000 RPM",
+    "description": "50,000 RPM micromotor for fast and precise trimming and polishing.",
+    "category": "Dental Labs",
+    "image": "images/50-000-rpm-micromotor.png",
+    "price": 1000.0,
+    "originalPrice": null,
+    "sortOrder": 66
+  },
+  {
+    "id": "md-067",
+    "name": "Micromotor 30,000 RPM",
+    "description": "30,000 RPM micromotor for routine lab finishing tasks.",
+    "category": "Dental Labs",
+    "image": "images/30-000-rpm-micromotor.png",
+    "price": 450.0,
+    "originalPrice": null,
+    "sortOrder": 67
+  },
+  {
+    "id": "md-068",
+    "name": "Stain kit (paste)",
+    "description": "Coloring paste for characterizing and shading ceramic restorations.",
+    "category": "Dental Labs",
+    "image": "images/stain-kit-paste.png",
+    "price": 2000.0,
+    "originalPrice": null,
+    "sortOrder": 68
+  },
+  {
+    "id": "md-069",
+    "name": "Porcelain kit (powder)",
+    "description": "Porcelain powder set for building natural-looking ceramic restorations.",
+    "category": "Dental Labs",
+    "image": "images/porcelain-kit-powder-2.png",
+    "price": 1800.0,
+    "originalPrice": null,
+    "sortOrder": 69
+  },
+  {
+    "id": "md-070",
+    "name": "HST-N7-01 (training block for students)",
+    "description": "HST-N7-01 (training block for students) - Practice block used for student training in dental restoration procedures.",
+    "category": "Dental Labs",
+    "image": "images/hst-n7-01-training-block-for-students.png",
+    "price": 20.0,
+    "originalPrice": null,
+    "sortOrder": 70
+  },
+  {
+    "id": "md-071",
+    "name": "Tray base",
+    "description": "Base tray used for holding and organizing dental impressions.",
+    "category": "Dental Labs",
+    "image": "images/tray-base.png",
+    "price": 30.0,
+    "originalPrice": null,
+    "sortOrder": 71
+  },
+  {
+    "id": "md-072",
+    "name": "Plastic impression tray",
+    "description": "L, M, S (blue) — 300L / 300M / 300S for accurate impression taking.",
+    "category": "Dental Labs",
+    "image": "images/plastic-impression-tray.png",
+    "price": 3.0,
+    "originalPrice": null,
+    "sortOrder": 72
+  },
+  {
+    "id": "md-073",
+    "name": "Work pans metal clip",
+    "description": "Work pans with secure metal clips for organizing lab cases.",
+    "category": "Dental Labs",
+    "image": "images/work-pans-metal-clip.png",
+    "price": 10.0,
+    "originalPrice": null,
+    "sortOrder": 73
+  },
+  {
+    "id": "md-074",
+    "name": "Membrane box yellow clip",
+    "description": "Protective box for storing and transporting dental membranes.",
+    "category": "Dental Labs",
+    "image": "images/membrane-box-yellow-clip.png",
+    "price": 3.0,
+    "originalPrice": null,
+    "sortOrder": 74
+  },
+  {
+    "id": "md-075",
+    "name": "16 hole veneer box",
+    "description": "Compact box for storing up to 16 veneer units safely.",
+    "category": "Dental Labs",
+    "image": "images/16-hole-veneer-box.png",
+    "price": 15.0,
+    "originalPrice": null,
+    "sortOrder": 75
+  },
+  {
+    "id": "md-076",
+    "name": "Denture box with sponge - L, S",
+    "description": "Storage box with protective sponge insert for dentures.",
+    "category": "Dental Labs",
+    "image": "images/denture-box-with-sponge-l-s.png",
+    "price": 5.0,
+    "originalPrice": null,
+    "sortOrder": 76
+  },
+  {
+    "id": "md-077",
+    "name": "60 hole bur box",
+    "description": "Large-capacity bur organizer with 60 holes.",
+    "category": "Dental Labs",
+    "image": "images/60-hole-bur-box.png",
+    "price": 50.0,
+    "originalPrice": null,
+    "sortOrder": 77
+  },
+  {
+    "id": "md-078",
+    "name": "36 hole bur box - A, D",
+    "description": "Compact bur box models A and D for easy bur storage.",
+    "category": "Dental Labs",
+    "image": "images/36-hole-bur-box-a-d.png",
+    "price": 35.0,
+    "originalPrice": null,
+    "sortOrder": 78
+  },
+  {
+    "id": "md-079",
+    "name": "60 hole bur box B022",
+    "description": "Premium 60-hole bur box, ideal for lab organization.",
+    "category": "Dental Labs",
+    "image": "images/60-hole-bur-box-b022.png",
+    "price": 60.0,
+    "originalPrice": null,
+    "sortOrder": 79
+  },
+  {
+    "id": "md-080",
+    "name": "Firing tray - 1#, 4#",
+    "description": "Ceramic firing tray for dental porcelain firing processes.",
+    "category": "Dental Labs",
+    "image": "images/firing-tray.png",
+    "price": 50.0,
+    "originalPrice": null,
+    "sortOrder": 80
+  },
+  {
+    "id": "md-081",
+    "name": "New flask - upper, lower",
+    "description": "Upper and lower flasks used for denture processing.",
+    "category": "Dental Labs",
+    "image": "images/new-flask-upper-lower.png",
+    "price": 150.0,
+    "originalPrice": null,
+    "sortOrder": 81
+  },
+  {
+    "id": "md-082",
+    "name": "Black articulator",
+    "description": "Full articulator for precise model alignment and occlusion.",
+    "category": "Dental Labs",
+    "image": "images/black-articulator.png",
+    "price": 350.0,
+    "originalPrice": null,
+    "sortOrder": 82
+  },
+  {
+    "id": "md-083",
+    "name": "Zink articulator - L, M",
+    "description": "Zinc alloy articulator available in multiple sizes (L, M).",
+    "category": "Dental Labs",
+    "image": "images/zink-articulator-l-m.png",
+    "price": 20.0,
+    "originalPrice": null,
+    "sortOrder": 83
+  },
+  {
+    "id": "md-084",
+    "name": "Black plastic articulator",
+    "description": "Lightweight articulator for model alignment and occlusion checking.",
+    "category": "Dental Labs",
+    "image": "images/black-plastic-articulator.png",
+    "price": 0.0,
+    "originalPrice": null,
+    "sortOrder": 84
+  },
+  {
+    "id": "md-085",
+    "name": "Photo light DP-016",
+    "description": "High-intensity photo light for dental photography.",
+    "category": "Dental Labs",
+    "image": "images/photo-light-dp-016.png",
+    "price": 250.0,
+    "originalPrice": null,
+    "sortOrder": 85
+  },
+  {
+    "id": "md-086",
+    "name": "JG-218 sandblaster",
+    "description": "Precision sandblaster for cleaning and surface preparation.",
+    "category": "Dental Labs",
+    "image": "images/jg-218-sandblaster.png",
+    "price": 1300.0,
+    "originalPrice": null,
+    "sortOrder": 86
+  },
+  {
+    "id": "md-087",
+    "name": "Model trimmer JG-209",
+    "description": "Model trimmer for precise finishing of dental models.",
+    "category": "Dental Labs",
+    "image": "images/model-trimmer-jg-209.png",
+    "price": 1800.0,
+    "originalPrice": null,
+    "sortOrder": 87
+  },
+  {
+    "id": "md-088",
+    "name": "Steamer",
+    "description": "Steam cleaner for removing wax and polishing residues.",
+    "category": "Dental Labs",
+    "image": "images/steamer.png",
+    "price": 2500.0,
+    "originalPrice": null,
+    "sortOrder": 88
+  },
+  {
+    "id": "md-089",
+    "name": "Metal pins",
+    "description": "Metal retention pins for securing dental models.",
+    "category": "Dental Labs",
+    "image": "images/metal-pins.png",
+    "price": 25.0,
+    "originalPrice": null,
+    "sortOrder": 89
+  },
+  {
+    "id": "md-090",
+    "name": "Ceramic pins",
+    "description": "Ceramic retention pins for high-temperature firing applications.",
+    "category": "Dental Labs",
+    "image": "images/ceramic-pins.png",
+    "price": 25.0,
+    "originalPrice": null,
+    "sortOrder": 90
+  },
+  {
+    "id": "md-091",
+    "name": "Ceramics sculpturing instrument 2#",
+    "description": "Fine sculpting tool for shaping ceramic restorations.",
+    "category": "Dental Labs",
+    "image": "images/ceramics-sculpturing-instrument-2.png",
+    "price": 30.0,
+    "originalPrice": null,
+    "sortOrder": 91
+  },
+  {
+    "id": "md-092",
+    "name": "RF-009 4 polish wheels",
+    "description": "Set of 4 polishing wheels for finishing and smoothing restorations.",
+    "category": "Dental Labs",
+    "image": "images/rf-009-4-polish-wheels.png",
+    "price": 100.0,
+    "originalPrice": null,
+    "sortOrder": 92
+  },
+  {
+    "id": "md-093",
+    "name": "Red wax 250g",
+    "description": "Soft modeling wax for sculpting dental prosthetics.",
+    "category": "Dental Labs",
+    "image": "images/red-wax-250g.png",
+    "price": 20.0,
+    "originalPrice": null,
+    "sortOrder": 93
+  },
+  {
+    "id": "md-094",
+    "name": "light cure acrylic sheets",
+    "description": "Wax used during denture processing and adjustments.",
+    "category": "Dental Labs",
+    "image": "images/light-cure-acrylic-sheets.png",
+    "price": 350.0,
+    "originalPrice": null,
+    "sortOrder": 94
+  },
+  {
+    "id": "md-095",
+    "name": "Washable model resin gray",
+    "description": "High-precision washable resin for 3D printed dental models.",
+    "category": "Dental Labs",
+    "image": "images/washable-model-resin-gray.png",
+    "price": 200.0,
+    "originalPrice": null,
+    "sortOrder": 95
+  },
+  {
+    "id": "md-096",
+    "name": "Temp C&B resin A2",
+    "description": "Resin for temporary crowns and bridges with natural shade A2.",
+    "category": "Dental Labs",
+    "image": "images/temp-c-b-resin-a2.png",
+    "price": 550.0,
+    "originalPrice": null,
+    "sortOrder": 96
+  },
+  {
+    "id": "md-097",
+    "name": "Permanent crown resin",
+    "description": "Durable resin material for permanent dental restorations.",
+    "category": "Dental Labs",
+    "image": "images/permanent-crown-resin.png",
+    "price": 1200.0,
+    "originalPrice": null,
+    "sortOrder": 97
+  },
+  {
+    "id": "md-098",
+    "name": "Planting model resin",
+    "description": "Specialized resin for implant and surgical guide modeling.",
+    "category": "Dental Labs",
+    "image": "images/planting-model-resin.png",
+    "price": 220.0,
+    "originalPrice": null,
+    "sortOrder": 98
+  },
+  {
+    "id": "md-099",
+    "name": "ELEGOO Saturn 4 ultra 12K",
+    "description": "High-resolution 3D printer for detailed dental model production.",
+    "category": "Dental Labs",
+    "image": "images/elegoo-saturn-4-ultra-12k.png",
+    "price": 0.0,
+    "originalPrice": null,
+    "sortOrder": 99
+  },
+  {
+    "id": "md-100",
+    "name": "Dual function (zirconia and metal argon furnace)",
+    "description": "Advanced furnace supporting both zirconia sintering and metal casting under argon.",
+    "category": "Dental Labs",
+    "image": "images/dual-function-zirconia-and-metal-argon-furnace.png",
+    "price": 30000.0,
+    "originalPrice": null,
+    "sortOrder": 100
+  },
+  {
+    "id": "md-101",
+    "name": "Sterilization pouch",
+    "description": "Sterilization pouch - 90×260mm for safe instrument packaging and autoclaving.",
+    "category": "Medical Supplies",
+    "image": "images/sterilization-pouch.png",
+    "price": 0.0,
+    "originalPrice": null,
+    "sortOrder": 101
+  },
+  {
+    "id": "md-102",
+    "name": "Sterilization pouch (metal types)",
+    "description": "Sterilization pouch — metal handle, snap type, and bowl type options for different sterilization workflows.",
+    "category": "Medical Supplies",
+    "image": "images/sterilization-pouchmetal.png",
+    "price": 0.0,
+    "originalPrice": null,
+    "sortOrder": 102
+  },
+  {
+    "id": "md-103",
+    "name": "Barrier film",
+    "description": "Barrier film — 4×6 inch, 4s, without base and box; protects surfaces and equipment during procedures.",
+    "category": "Medical Supplies",
+    "image": "images/barrier-film.png",
+    "price": 0.0,
+    "originalPrice": null,
+    "sortOrder": 103
+  },
+  {
+    "id": "md-104",
+    "name": "Alcohol lamp",
+    "description": "Alcohol lamp — stable flame heat source for lab sterilization and quick burn-off tasks.",
+    "category": "Medical Supplies",
+    "image": "images/alcohol-lamp.png",
+    "price": 0.0,
+    "originalPrice": null,
+    "sortOrder": 104
+  },
+  {
+    "id": "md-105",
+    "name": "Press type cotton roll box",
+    "description": "Press-type cotton roll dispenser — keeps rolls clean, dry, and easy to dispense during procedures.",
+    "category": "Medical Supplies",
+    "image": "images/press-type-cotton-roll-box.png",
+    "price": 0.0,
+    "originalPrice": null,
+    "sortOrder": 105
+  },
+  {
+    "id": "md-106",
+    "name": "Intra Owner Scanner",
+    "description": "Digital intraoral scanner for fast, accurate 3D impressions and streamlined digital workflows.",
+    "category": "Medical Supplies",
+    "image": "images/intra-owner-scanner.png",
+    "price": 0.0,
+    "originalPrice": null,
+    "sortOrder": 106
+  },
+  {
+    "id": "md-107",
+    "name": "BD-2016 (Portable Dental Unit)",
+    "description": "Compact, mobile dental unit equipped with air compressor, suction, and instrument tray for field or home dental care.",
+    "category": "Dental Devices",
+    "image": "images/bd-2016-portable-dental-unit.png",
+    "price": 0.0,
+    "originalPrice": null,
+    "sortOrder": 107
+  },
+  {
+    "id": "md-108",
+    "name": "1.8m Workbench",
+    "description": "Heavy-duty 1.8-meter laboratory workbench with drawers and power outlets for dental lab operations.",
+    "category": "Dental Devices",
+    "image": "images/1-8m-workbench.png",
+    "price": 0.0,
+    "originalPrice": null,
+    "sortOrder": 108
+  },
+  {
+    "id": "md-109",
+    "name": "X-Ray Machine",
+    "description": "High-resolution dental X-ray unit with adjustable exposure and digital imaging compatibility for diagnostic precision.",
+    "category": "Dental Devices",
+    "image": "images/x-ray-machine-dental.png",
+    "price": 0.0,
+    "originalPrice": null,
+    "sortOrder": 109
+  },
+  {
+    "id": "md-110",
+    "name": "Three-Tier Trolley with power supply",
+    "description": "Multi-level mobile trolley with side bracket for convenient storage and equipment transport in dental clinics.",
+    "category": "Dental Devices",
+    "image": "images/three-tier-trolley-with-bracket.png",
+    "price": 0.0,
+    "originalPrice": null,
+    "sortOrder": 110
+  }
+]
