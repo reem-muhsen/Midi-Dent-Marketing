@@ -1,14 +1,14 @@
 import { useState } from 'react'
 import { Check, Plus, Minus, ShoppingCart } from 'lucide-react'
-import { discount, imageUrl, isQuoted, money } from '../lib/catalog'
+import { discount, imageUrl, isQuoted, money, productElementId } from '../lib/catalog'
 import type { Product } from '../lib/types'
-export default function ProductCard({product,onAdd}:{product:Product,onAdd:(p:Product,q:number)=>void}) {
+export default function ProductCard({product,onAdd,highlighted=false}:{product:Product,onAdd:(p:Product,q:number)=>void,highlighted?:boolean}) {
   const [quantity,setQuantity]=useState(1)
   const [added,setAdded]=useState(false)
   const [expanded,setExpanded]=useState(false)
   const saving=discount(product)
   const change=(n:number)=>setQuantity(Math.min(999,Math.max(1,Number.isFinite(n)?Math.floor(n):1)))
-  return <article className="product-card">
+  return <article id={productElementId(product.id)} className={'product-card'+(highlighted?' product-highlight':'')}>
     <div className="product-image">
       <img src={imageUrl(product.image)} alt={product.name} loading="lazy" decoding="async" width="220" height="168"/>
       {saving!==null && <span className="discount-badge">SALE −{saving}%</span>}

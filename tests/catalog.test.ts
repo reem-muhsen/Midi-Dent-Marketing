@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest'
 import { existsSync } from 'node:fs'
 import { resolve } from 'node:path'
-import { ORIGINAL_PRODUCTS, buildOrderMessage, cartLines, cartTotal, categorySectionId, discount, isQuoted, searchProducts, updateCart, validProduct } from '../src/lib/catalog'
+import { ORIGINAL_PRODUCTS, buildOrderMessage, cartLines, cartTotal, categorySectionId, discount, findProduct, isQuoted, searchProducts, updateCart, validProduct } from '../src/lib/catalog'
 import { CATEGORIES } from '../src/lib/types'
 
 describe('Migrated product data',()=>{
@@ -27,6 +27,12 @@ describe('Search and section navigation',()=>{
   it('keeps the original catalog order and returns no matches for unknown products',()=>{
     expect(searchProducts(ORIGINAL_PRODUCTS,'').map(p=>p.id)).toEqual(ORIGINAL_PRODUCTS.map(p=>p.id))
     expect(searchProducts(ORIGINAL_PRODUCTS,'no-such-item-xyz')).toHaveLength(0)
+  })
+  it('selects the exact matching product first, supports partial search, and rejects empty queries',()=>{
+    expect(findProduct(ORIGINAL_PRODUCTS,'  DENTAL BIB CLIP  ')?.id).toBe('md-003')
+    expect(findProduct(ORIGINAL_PRODUCTS,'bib clip')?.id).toBe('md-003')
+    expect(findProduct(ORIGINAL_PRODUCTS,'')).toBeUndefined()
+    expect(findProduct(ORIGINAL_PRODUCTS,'no-such-item-xyz')).toBeUndefined()
   })
   it('gives each original category a unique section target',()=>{
     expect(new Set(CATEGORIES.map(categorySectionId)).size).toBe(CATEGORIES.length)

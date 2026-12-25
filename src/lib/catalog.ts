@@ -20,6 +20,16 @@ export function searchProducts(products: Product[], query: string) {
     return words.every(w => search.includes(w))
   }).sort((a,b) => a.sortOrder - b.sortOrder)
 }
+export function findProduct(products: Product[], query: string): Product | undefined {
+  const term = query.trim().toLowerCase()
+  if (!term) return undefined
+  const candidates = searchProducts(products, term)
+  return candidates.find(p => p.name.toLowerCase().trim() === term)
+    ?? candidates.find(p => p.name.toLowerCase().includes(term))
+    ?? candidates.find(p => p.description.toLowerCase().includes(term))
+    ?? candidates[0]
+}
+export const productElementId = (id: string) => 'product-' + id
 export function validProduct(value: unknown): value is Product {
   if (!value || typeof value !== 'object') return false
   const p = value as Product

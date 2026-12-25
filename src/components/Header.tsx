@@ -5,13 +5,14 @@ import { imageUrl } from '../lib/catalog'
 
 interface Props {
   query: string
+  searchError: string
   cartCount: number
   onQuery: (value:string)=>void
   onSearch: ()=>void
   onCategory:(category:Category)=>void
   onCart:()=>void
 }
-export default function Header({query,cartCount,onQuery,onSearch,onCategory,onCart}:Props) {
+export default function Header({query,searchError,cartCount,onQuery,onSearch,onCategory,onCart}:Props) {
   const [menu,setMenu]=useState(false)
   const dropdown=useRef<HTMLDivElement>(null)
   const header=useRef<HTMLElement>(null)
@@ -44,9 +45,10 @@ export default function Header({query,cartCount,onQuery,onSearch,onCategory,onCa
         </a>
         <div className="search-cart-wrapper">
           <form className="search-container" role="search" onSubmit={e=>{e.preventDefault();onSearch()}}>
-            <input type="search" aria-label="Search products" placeholder="Search products..." value={query} onChange={e=>onQuery(e.target.value)}/>
+            <input type="search" aria-label="Search products" placeholder="Search products..." value={query} onChange={e=>onQuery(e.target.value)} aria-invalid={!!searchError} aria-describedby={searchError?'search-error':undefined}/>
             {query && <button type="button" className="search-clear" aria-label="Clear search" onClick={()=>onQuery('')}><X size={16}/></button>}
             <button type="submit" className="search-submit" aria-label="Search"><Search size={19}/></button>
+            {searchError && <p id="search-error" className="search-error" role="alert">{searchError}</p>}
           </form>
           <button className="cart-icon" type="button" onClick={onCart} aria-label={'Open cart, '+cartCount+' items'}>
             <img src={imageUrl('images/iconscart.png')} width="36" height="36" alt=""/>
